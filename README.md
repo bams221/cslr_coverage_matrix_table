@@ -36,23 +36,23 @@
 
 ## Criteria definition
 
-| Column                                     | Descrption                                                                                                                                                                                |
-| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ID                                         | Relevant local ID of the study                                                                                                                                                            |
-| Title and DOI/URL                          | Studie's title, DOI and URL                                                                                                                                                               |
-| Publication year                           | Year of publication                                                                                                                                                                       |
-| Publication venue                          | Name of the journal or conference in which the survey was published                                                                                                                       |
-| Corpora                                    | Number of distinct corpora substantively described or compared for CSLR. Record their names and count dataset variants consistently.                                                      |
-| Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, capture settings, participant recruitment, or sourcing existing videos.                                              |
-| CSLR challenges                            | Identifies and discusses technical challenges specific to CSLR                                                                                                                            |
-| Manual and non-manual cues                 | Discussusses manual cues — handshape, orientation, location, and movement — and non-manual cues — facial expression, mouthing, head and body movements                                    |
-| Visual feature models                      | Discusses models for extracting visual features                                                                                                                                           |
-| Temporal approaches                        | Modeling sequences and motion using RNNs/LSTMs, temporal convolutions, Transformers, or other approaches.                                                                                 |
-| Alignment and decoding approaches          | Discusses temporal alignment between video frames and gloss sequences, segmentation, and/or decoding approaches, including CTC and HMM-based methods.                                     |
-| Learning strategies and knowledge transfer | Explores pretraining, self-supervision, weak supervision, distillation, and cross-language or cross-domain transfer.                                                                      |
-| Data augmentation                          | Spatial/temporal transformations, synthetic training data, and analysis of their benefits or limitations.                                                                                 |
-| Language models                            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                                                      |
-| Generative models                          | Discusses generative models used to support CSLR, identifying their purpose, such as synthetic training-data generation                                                                   |
-| Taxonomy                                   | Provides an explicit classification of CSLR approaches into defined categories and organizes reviewed studies using that classification.                                                  |
-| Applications                               | Discusses application scenarios or systems using CSLR.                                                                                                                                    |
-| Ethical risks                              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, Deaf community participation, or consequences of recognition errors. |
+| Column                     | Descrption                                                                                                                                              |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ID                         | Relevant local ID of the study                                                                                                                          |
+| Title and DOI              | Studie's title, DOI and URL                                                                                                                             |
+| Publication year           | Year of publication                                                                                                                                     |
+| Publication venue          | Name of the journal or conference in which the survey was published                                                                                     |
+| Languages corpora          | List of distinct corpora substantively described or compared for CSLR. Write list, separated by comma                                                   |
+| Data acquisition methods   | Discusses how CSLR data are collected: recording devices or sensors, e.g. rgb camera, gloves, watches, sensors.                                         |
+| CSLR challenges            | Identifies and discusses technical challenges specific to CSLR                                                                                          |
+| Manual and non-manual cues | Discusses both manual cues - handshape, orientation, location, and movement - and non-manual cues—facial expression, mouthing, head and body movements. |
+| Visual feature models      | Discusses models for extracting visual features                                                                                                         |
+| Temporal approaches        | Discusses methods to model sequences and motion (RNNs/LSTMs, temporal convolutions, transformers, or other approaches).                                 |
+| Alignment approaches       | Discusses approaches for temporal alignment between video frames and gloss sequences, segmentation.                                                     |
+| Learning strategies        | The survey has a dedicated section or subsection explaining how CSLR models are trained.                                                                |
+| Data augmentation          | Spatial/temporal transformations, and analysis of their benefits or limitations.                                                                        |
+| Language models            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                    |
+| Generative models          | Discusses generative models used in CSLR pipeline, such as diffusion models, deep generative models.                                                    |
+| Taxonomy                   | Provides an explicit classification of CSLR approaches into defined categories. Should include table or figure.                                         |
+| Applications               | Lists available applications or systems using CSLR methods in production.                                                                               |
+| Ethical risks              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, etc.                               |
